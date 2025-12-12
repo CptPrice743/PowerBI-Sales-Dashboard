@@ -4,7 +4,7 @@
 This project is a comprehensive business intelligence dashboard designed to analyze sales performance, identify regional trends, and track profitability. The solution transforms raw transaction data into actionable insights, enabling stakeholders to make data-driven decisions regarding product performance and revenue growth.
 
 ### Dashboard Preview
-![Dashboard Screenshot](Sales Dashboard Screenshot.png)
+![Dashboard Screenshot](./Sales%20Dashboard%20Screenshot.png)
 *(Note: Interactive elements include slicers for Month and Payment Mode, and dynamic Top N filtering)*
 
 ---
